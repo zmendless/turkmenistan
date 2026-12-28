@@ -1,6 +1,6 @@
 # Türkmenistan sunumu
 
-İndirme sayfası: https://zmendless.github.io/turkmenistan/
+**İndir:** https://github.com/zmendless/turkmenistan/releases/latest
 
 | Dosya | Ne zaman |
 |---|---|
